@@ -29,7 +29,7 @@ Hi, I’m Kanchan Gaikwad 👋
 
 📫 Connect With Me
 
-* LinkedIn: Add Your LinkedIn URL
+* LinkedIn: www.linkedin.com/in/kanchangaikwad21
 * Email: kanchangaikwad951@gmail.com
 
 ✨ Quote
